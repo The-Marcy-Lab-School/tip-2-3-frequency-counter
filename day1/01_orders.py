@@ -10,7 +10,7 @@ def tally_crash(orders):
         counts[item] = counts[item] + 1
     return counts
 
-print(tally_reset(orders))
+print(tally_crash(orders))
 # Prediction:
 # Actual:
 # Mistake: 
@@ -22,7 +22,7 @@ def tally_reset(orders):
         counts[item] = 1
     return counts
 
-print(tally_if(orders))
+print(tally_reset(orders))
 # Prediction:
 # Actual:
 # Mistake: 
@@ -37,7 +37,7 @@ def tally_if(orders):
         counts[item] = counts[item] + 1
     return counts
 
-print(tally_get(orders))
+print(tally_if(orders))
 # Prediction:
 # Actual:
 # Mistake: 
@@ -50,7 +50,7 @@ def tally_get(orders):
         counts[item] = counts.get(item, 0) + 1
     return counts
 
-print(tally_crash(orders))
+print(tally_get(orders))
 # Prediction:
 # Actual:
 # Why it works: 
